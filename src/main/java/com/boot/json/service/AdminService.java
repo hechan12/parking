@@ -57,6 +57,4 @@ public class AdminService {
         adminMapper.deleteCar(carNo);
 
     }
-		
-		
 }
